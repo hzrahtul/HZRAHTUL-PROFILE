@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> HZRAHTUL | PROFILE</title>
+    <link rel="stylesheet" href="style_2.css">
+</head>
+<body>
+
+    <!-- Splash Screen -->
+    <div class="splash-overlay" id="splashOverlay">
+        <div class="splash-shimmer"></div>
+        <div class="splash-beam beam1"></div>
+        <div class="splash-beam beam2"></div>
+        <div class="splash-orb orb1"></div>
+        <div class="splash-orb orb2"></div>
+        <div class="splash-orb orb3"></div>
+        <div class="splash-frame">
+            <div class="splash-content">
+                <div class="splash-monogram">HM</div>
+                <div class="splash-divider"></div>
+                <h1 class="splash-name">HAZIRAHTUL MADIHAH</h1>
+                <p class="splash-tagline">"Just me, and my self</p>
+                <button class="splash-btn" onclick="enterSite()">
+                    <span>Enter</span>
+                    <span class="splash-btn-arrow">&#9654;</span>
+                </button>
+                <p class="splash-hint">&#127911; Best experienced with sound on</p>
+            </div>
+        </div>
+    </div>
+
+<div class="site-wrapper" id="siteWrapper">
+
+    <audio id="bgMusic" loop>
+        <source src="background.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">HZRAHTUL</a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active" onclick="toggleMenu()">Home</a></li>
+                <li><a href="#biodata" onclick="toggleMenu()">Biodata</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+                <li><a href="#family" onclick="toggleMenu()">Family</a></li>
+                <li><a href="#gallery" onclick="toggleMenu()">Gallery</a></li>
+                <li><a href="#multimedia" onclick="toggleMenu()">Multimedia</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="particles-container">
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="light-beam"></div>
+        <div class="mercury-blob b1"></div>
+        <div class="mercury-blob b2"></div>
+        <div class="glitter-layer">
+            <div class="glitter-star"></div><div class="glitter-star"></div>
+            <div class="glitter-star"></div><div class="glitter-star"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-greeting">HAZIRAHTUL MADIHAH BINTI HAMDAN</p>
+            <P class="hero-name">WELCOME TO MY WORLD </h1>
+            <p class="hero-tagline">"Passionate. Active. Always Growing."</p>
+            <a href="#biodata" class="hero-cta">Discover My Story</a>
+        </div>
+        <div class="scroll-indicator"><span></span></div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+        <div class="glitter-layer">
+            <div class="glitter-star"></div><div class="glitter-star"></div>
+            <div class="glitter-star"></div>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-item"><div class="stat-number">2nd</div><div class="stat-label">Years Study</div></div>
+            <div class="stat-item"><div class="stat-number">3.4</div><div class="stat-label">CGPA</div></div>
+            <div class="stat-item"><div class="stat-number">10+</div><div class="stat-label">Activities</div></div>
+            <div class="stat-item"><div class="stat-number">3</div><div class="stat-label">Awards</div></div>
+        </div>
+    </section>
+
+    <!-- Biodata -->
+    <section id="biodata" class="section">
+        <h2 class="section-title">Biodata</h2>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <div class="biodata-wrapper">
+            <div class="lanyard-display">
+                <div class="lanyard-strap"></div>
+                <div class="lanyard-clip"></div>
+                <div class="id-card-anchor">
+                    <div class="id-card">
+                        <div class="id-card-header">
+                            <h3>Universiti Teknologi MARA</h3>
+                            <p>Student Identification Card</p>
+                        </div>
+                        <div class="id-card-photo-wrapper">
+                            <img src="formal.jpg" alt="Formal Photo" class="id-card-photo">
+                        </div>
+                        <div class="id-card-info">
+                            <div class="id-card-name">HAZIRAHTUL MADIHAH BINTI HAMDAN</div>
+                            <div class="id-card-role">Information Science Student</div>
+                            <div class="id-card-details">
+                                <strong>ID:</strong> 2024913107<br>
+                                <strong>Faculty:</strong> Information Sciences<br>
+                                <strong>Campus:</strong> Rembau
+                            </div>
+                        </div>
+                        <div class="id-card-footer"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="card profile-details">
+                <div class="detail-item"><span class="detail-label">Full Name</span><span class="detail-value">HAZIRAHTUL MADIHAH BINTI HAMDAN </span></div>
+                <div class="detail-item"><span class="detail-label">Student ID</span><span class="detail-value">2024913107</span></div>
+                <div class="detail-item"><span class="detail-label">Date of Birth</span><span class="detail-value">22nd September 2005</span></div>
+                <div class="detail-item"><span class="detail-label">Age</span><span class="detail-value">21 years old</span></div>
+                <div class="detail-item"><span class="detail-label">Nationality</span><span class="detail-value">Malaysian</span></div>
+                <div class="detail-item"><span class="detail-label">Faculty</span><span class="detail-value">Information Science</span></div>
+                <div class="detail-item"><span class="detail-label">Programme</span><span class="detail-value">Diploma of Information Sciences</span></div>
+                <div class="detail-item"><span class="detail-label">Campus</span><span class="detail-value">UiTM Rembau</span></div>
+                <div class="detail-item"><span class="detail-label">Email</span><span class="detail-value">2024913107@student.uitm.edu.my</span></div>
+                <div class="detail-item"><span class="detail-label">Phone</span><span class="detail-value">+60 14-764 5638</span></div>
+            </div>
+        </div>
+        <div class="card" style="margin-top: 40px;">
+            <h3>Personal Statement</h3>
+            <p>I am a driven and enthusiastic individual who believes in the power of active involvement to shape one's character. Throughout my time at university, I have consistently sought opportunities to grow &mdash; not just academically, but also as a leader, a team player, and a community member.</p>
+        </div>
+        <div class="card">
+            <h3>Skills</h3>
+            <div class="skill-bar-wrapper"><div class="skill-bar-header"><span>Leadership</span><span>90%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div></div>
+            <div class="skill-bar-wrapper"><div class="skill-bar-header"><span>Communication</span><span>85%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div></div>
+            <div class="skill-bar-wrapper"><div class="skill-bar-header"><span>Web Development</span><span>75%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-width="75%"></div></div></div>
+            <div class="skill-bar-wrapper"><div class="skill-bar-header"><span>Graphic Design</span><span>70%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-width="70%"></div></div></div>
+            <div class="skill-bar-wrapper"><div class="skill-bar-header"><span>Teamwork</span><span>95%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-width="95%"></div></div></div>
+        </div>
+        <div class="card">
+            <h3>Languages</h3>
+            <p>&#9679; Bahasa Malaysia &mdash; Native<br>&#9679; English &mdash; Basic<br>&#9679; Hangul &mdash; Basic</p>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section" style="background: linear-gradient(180deg, transparent, rgba(212,175,55,0.03), transparent);">
+        <h2 class="section-title">Experience</h2>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <div class="timeline">
+            <div class="timeline-item left"><div class="card"><h3>Class Representative &mdash; CDIM110 5A</h3><div class="card-meta">2024 &mdash; Present</div><p>Representative of class CDIM110 5A which consists of 35 student in one class</p></div></div>
+            <div class="timeline-item right"><div class="card"><h3>Assistant Head of Exco Special Duties &mdash; Jawatankuasa Sukan Pelajar JSP</h3><div class="card-meta">2025 &mdash; 2026 </div><p>Organized sport event for UiTM Rembau & Negeri Sembilan .</p></div></div>
+            <div class="timeline-item left"><div class="card"><h3>Bridged committee member &mdash; Bridged Sukarelawan Club </h3><div class="card-meta">2024</div><p>Coordinated volunteer activities in rural communities at UiTM .</p></div></div>
+            <div class="timeline-item right"><div class="card"><h3>IMCO &mdash; Faculty Carnival</h3><div class="card-meta">2024 &mdash; 2025</div><p>Served in logistics and programming. Helped plan event schedules and manage 20+ booths.</p></div></div>
+            <div class="timeline-item left"><div class="card"><h3>Sports Representative &mdash; Handball</h3><div class="card-meta">2024 &mdash; Present</div><p>Represented the faculty in inter-faculty sports competitions.</p></div></div>
+        </div>
+<section id="Awards & Achievementsh" class="section" style="background: linear-gradient(180deg, transparent, rgba(212,175,55,0.03), transparent);">
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <h3 class="section-title" style="font-size: 24px;">Awards &amp; Achievements</h3>
+        <div class="card"><h3>Dean's List Award</h3><div class="card-meta">Semester 1 Pra-Diploma, 2023</div><p>Achieved a GPA of 3.5 and above, recognized for academic excellence.</p></div>
+        <div class="card"><h3> Sport Event &mdash; University</h3><div class="card-meta">2024</div><p> Super Nine Tournement for handball.</p></div>
+        <div class="card"><h3> Community Event Outreach &mdash; Seoul,Korea</h3><div class="card-meta">2026</div><p> Appreciation from UiTM</p></div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+        <h2 class="section-title">Education</h2>  
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-ribbon"></div>
+                <div class="cert-seal">&#127891;</div>
+                <h3>Diploma in Information Sciences </h3>
+                <div class="card-meta">UiTM &bull; 2024 &mdash; Present</div>
+                <p>Currently pursuing my diploma with a focus on information management and digital technologies.</p>
+                <p><strong>CGPA:</strong> 3.4 / 4.00</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-ribbon"></div>
+                <div class="cert-seal">&#127891;</div>
+                <h3>Pra-Diploma in Business Management</h3>
+                <div class="card-meta">UiTM &bull; 2023 &mdash; 2024</div>
+                <p>Completed pra-diploma with a strong foundation in business management.</p>
+                <p><strong>CGPA:</strong> 3.60 / 4.00</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-ribbon"></div>
+                <div class="cert-seal">&#127891;</div>
+                <h3>Sijil Pelajaran Malaysia (SPM)</h3>
+                <div class="card-meta">Sekolah Menengah Kebangsaan Pendeta Za'ba &bull; 2023</div>
+                <p>Completed High school and active in co-curricular activities.</p>
+                <p><strong>Result:</strong> 1A 4B 2C</p>
+            </div>
+             <div class="cert-card">
+                <div class="cert-ribbon"></div>
+                <div class="cert-seal">&#127891;</div>
+                <h3>Ujian Penilaian Kelas KAFA (UPKK)</h3>
+                <div class="card-meta">Sekolah Kebangsaan Taman Dusun Nyior &bull; 2016</div>
+                <p>Completed elementary school with excelent results.</p>
+                <p><strong>Result:</strong> 7A 1B</p>
+        </div>
+
+    </section> 
+
+    <!-- Relevent Course -->
+    <section class="section" id="courses">
+        <h2 class="section-title">RELEVANT COURSES</h2>
+        <div class="divider">
+            <span class="divider-line"></span>
+            <span class="divider-diamond"></span>
+            <span class="divider-line"></span>
+        </div>
+        <div class="card">
+            <h3>Web Development &amp; Design</h3>
+            <div class="card-meta">IMD318 &bull; SEMESTER 5</div>
+            <p>Learning HTML, CSS, and web design principles. This portfolio is a product of this course.</p>
+        </div>
+        <div class="card">
+            <h3>Database for Business Information Professionals</h3>
+            <div class="card-meta">IMD261 &bull; SEMESTER 5</div>
+            <p>Studied relational database design, SQL programming, and data modeling.</p>
+        </div>
+        <div class="card">
+            <h3>Multimedia of Informaton Presentation</h3>
+            <div class="card-meta">IMD316 &bull; SEMESTER 5</div>
+            <p>Learned to design and produce engaging digital content.</p>
+        </div>  <div class="card">
+            <h3>Foundation Of Record Management</h3>
+            <div class="card-meta">IMD161 &bull; SEMESTER 2</div>
+            <p>Learned to analyze record in a types.</p>
+        </div>
+    </section>
+
+    <!-- Family -->
+    <section id="family" class="section" style="background: linear-gradient(180deg, transparent, rgba(212,175,55,0.03), transparent);">
+        <h2 class="section-title">Family</h2>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <div class="card" style="text-align: center; margin-bottom: 40px;">
+            <p style="font-size: 18px; font-style: italic; color: #800020;">"Family is not an important thing. It's everything." &mdash; Michael J. Fox</p>
+        <div class="card" style="text-align: center; margin-top: 40px;">
+            <h3>Our Family Together</h3>
+            <div class="card-meta">The Bond That Keeps Us Strong</div>
+            <br><img src="raya.jpg" alt="Family Group" style="max-width: 100%; border-radius: 12px; box-shadow: 0 5px 20px rgba(128,0,32,0.15);">
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+        <h2 class="section-title">Gallery</h2>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <div class="photobooth">
+            <div class="photobooth-machine">
+                <div class="booth-curtain"></div>
+                <div class="booth-lens"></div>
+                <div class="booth-flash"></div>
+                <div class="booth-screen">PHOTO BOOTH</div>
+            </div>
+            <div class="booth-slot"></div>
+            <div class="booth-photos">
+                <div class="booth-photo" onclick="downloadPhoto('form5.jpg','high-school-2023')">
+                    <img src="form5.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">High School 2023</div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('pradip.jpg','Pradiploma-Colleague-2024')">
+                    <img src="pradip.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">'Pradiploma Colleague 2024</div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('swift.jpg','Swift-Run-2024')">
+                    <img src="swift.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">Swift Run 2024</div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('seki.jpg','JSP-Seki-2024')">
+                    <img src="seki.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">JSP Seki 2024</div>
+                </div>
+                 <div class="booth-photo" onclick="downloadPhoto('jspsuper.jpg','Super-UiTM-2026')">
+                    <img src="jspsuper.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">SUPER UiTM 2026 </div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('bubble.jpg','JSP-Bubble-Run-2025')">
+                    <img src="bubble.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">JSP Bubble Run 2025</div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('class.jpg','CDIM-5A-2026')">
+                    <img src="class.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">CDIM 5A 2026</div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('n9.jpg','SUPER-NINE-2026')">
+                    <img src="n9.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">SUPER NINE 2026</div>
+                </div>
+                <div class="booth-photo" onclick="downloadPhoto('intern.jpg','Internship-2026')">
+                    <img src="intern.jpg" alt="Gallery"><div class="booth-overlay"><span>&#11015; Download</span></div><div class="booth-caption">Internship 2026</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multimedia -->
+    <section id="multimedia" class="section" style="background: linear-gradient(180deg, transparent, rgba(212,175,55,0.03), transparent);">
+        <h2 class="section-title">Multimedia</h2>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <div class="tv-frame">
+            <div class="tv-antenna"></div>
+            <div class="tv-screen">
+                <!-- Gantikan "LINK_YOUTUBE_DI_SINI" dengan link URL YouTube sebenar -->
+<a href="https://youtu.be/sOsh_GKOny4?si=gmgdJwcv_L8R21kt" target="_blank" style="text-decoration: none; display: block; position: relative;">
+    
+    <!-- Gambar poster/thumbnail video awak -->
+    <img src="lng.jpg" alt="Video Thumbnail" style="width: 100%; height: auto; border-radius: 8px;">
+    
+    <!-- Butang Play dan Tajuk (akan nampak timbul di atas gambar) -->
+    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(122, 10, 58, 0.85); padding: 15px; text-align: center; border-radius: 0 0 8px 8px;">
+        <h3 style="color: #FFDF89; margin: 0 0 5px 0; font-family: 'Playfair Display', serif; font-size: 18px;">
+        Click to watch 
+        </h3>
+        <p style="color: #FFF; margin: 0; font-size: 14px;">NEVER LET GO</p>
+    </div>
+            </div>
+            <div class="tv-stand"></div>
+        </div>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        <h3 class="section-title" style="font-size: 24px;">Video Gallery</h3>
+        <div class="video-grid">
+            <div class="video-card"><video controls poster="superpic.jpg"><source src="uitmsuper.mp4" type="video/mp4"></video><div class="video-card-info"><h4>SUPER UITM 2026</h4><p>First experience as manager athlete</p></div></div>
+            <div class="video-card"><video controls poster="shippic.jpg"><source src="ship.mp4" type="video/mp4"></video><div class="video-card-info"><h4>Badminto Championship 2025</h4><p>Crew for the day</p></div></div>
+            <div class="video-card"><video controls poster="perkadpic.jpg"><source src="perkad.mp4" type="video/mp4"></video><div class="video-card-info"><h4>Pertandingan Kawad Kaki 2024</h4><p>With housemates</p></div></div>
+            <div class="video-card"><video controls poster="healpic.jpg"><source src="heal.mp4" type="video/mp4"></video><div class="video-card-info"><h4>Air Terjun Sungai Talan 2024</h4><p>Healing and chill</p></div></div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+   <!-- Contact -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="divider"><span class="divider-line"></span><span class="divider-diamond"></span><span class="divider-line"></span></div>
+        
+        <div class="contact-wrapper">
+            <!-- Bahagian Kiri (Kad + Links) -->
+            <div class="contact-left">
+                <div class="business-card">
+                    <div class="business-card-inner">
+                        <div class="business-card-front">
+                            <h3 style="font-family: 'Playfair Display', serif; font-size: 24px; margin: 10px 0;">Hzrahtul </h3>
+                            <p style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #D4AF37;">Information Science Student</p>
+                            <p style="font-size: 11px; margin-top: 10px; opacity: 0.7;">Hover to flip &#8634;</p>
+                        </div>
+                        <div class="business-card-back">
+                            <div style="font-size: 24px; color: #D4AF37;">&#9873;</div>
+                            <h4 style="font-family: 'Playfair Display', serif; font-size: 16px; margin: 8px 0;">UiTM Rembau </h4>
+                            <p style="font-size: 12px;">Faculty of Information Sciences</p>
+                            <p style="font-size: 12px;">71300, Rembau</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="mailto:2024913107@student.uitm.edu.my" class="clickable-contact">
+                    <div class="contact-icon">&#9993;</div>
+                    <div><h4>Email</h4><p>2024913107@student.uitm.edu.my</p></div>
+                </a>
+                <a href="https://wa.me/60147645638" target="_blank" class="clickable-contact">
+                    <div class="contact-icon">&#128172;</div>
+                    <div><h4>WhatsApp</h4><p>+60 14-764 5638</p></div>
+                </a>
+                <a href="tel:+60147645638" class="clickable-contact">
+                    <div class="contact-icon">&#9742;</div>
+                    <div><h4>Phone</h4><p>+60 14-764 5638</p></div>
+                </a>
+                <a href="https://www.instagram.com/hzraaaaahtul?igsh=MWRzbGp0YnBscW9sYg==" target="_blank" class="clickable-contact">
+                    <div class="contact-icon">&#128247;</div>
+                    <div><h4>Instagram</h4><p>@hzraaaaahtul</p></div>
+                </a>
+            </div>
+
+            <!-- Bahagian Kanan (Borang) -->
+            <div class="contact-form">
+                <form action="#" method="post">
+                    <h3 style="font-family: 'Playfair Display', serif; color: #800020; margin-bottom: 20px;">Send a Message</h3>
+                    <div class="form-group"><label>Your Name</label><input type="text" placeholder="Enter your name" required></div>
+                    <div class="form-group"><label>Your Email</label><input type="email" placeholder="Enter your email" required></div>
+                    <div class="form-group"><label>Subject</label><input type="text" placeholder="What is this about?"></div>
+                    <div class="form-group"><label>Message</label><textarea placeholder="Write your message..." required></textarea></div>
+                    <button type="submit" class="btn-primary" style="width: 100%; text-align: center;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">HZRAHTUL</div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#family">Family</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#multimedia">Multimedia</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="footer-statement">This website is created and owned by HZRAHTUL as part of IMD318 Individual Project, Universiti Teknologi MARA (UiTM). All content and design are original work.</p>
+            <p class="footer-copyright">&copy; 2025 HZRAHTUL. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <img id="lightbox-img" src="" alt="Gallery Image">
+</div>
+<button class="scroll-top" id="scrollTopBtn" onclick="scrollToTop()">&#8593;</button>
+<script src="script_2.js"></script>
+</body>
+</html>
